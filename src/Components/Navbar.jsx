@@ -21,7 +21,7 @@ import Image17 from "@/assets/navbar/17.webp";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import Logo from "@/components/Logo";
+import Logo from "@/Components/Logo";
 import { ChevronDown, Plus } from "lucide-react";
 import SlideButton from "@/Components/ActionButton";
 import Image from "next/image";
