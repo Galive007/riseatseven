@@ -21,7 +21,7 @@ import Image17 from "@/assets/navbar/17.webp";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import Logo from "@/components/Logo";
+import Logo from "@/Components/Logo";
 import { ChevronDown, Plus } from "lucide-react";
 import SlideButton from "@/Components/ActionButton";
 import Image from "next/image";
@@ -248,7 +248,7 @@ export default function Navbar() {
       <section
         ref={navbarRef}
         className={`${isPinned ? "fixed top-0 bg-white/70 backdrop-blur-md xl:backdrop-blur-none xl:bg-transparent" : "absolute top-0"
-          } z-50 w-full px-3 transition-transform duration-300 ${isVisible ? "translate-y-0" : "-translate-y-[120%]"
+          } z-50 w-full px-3 transition-transform duration-300 ${isVisible ? "translate-y-0 text-black" : "-translate-y-[120%]"
           } ${isPinned ? "pt-3" : "pt-12 text-white"}`}
       >
         <nav

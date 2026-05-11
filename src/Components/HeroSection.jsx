@@ -4,28 +4,28 @@ import Image from "next/image";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 
-import BG1 from "@/assets/images/banner-images/bg1.webp";
-import BG2 from "@/assets/images/banner-images/bg2.webp";
-import BG3 from "@/assets/images/banner-images/bg3.webp";
-import BG4 from "@/assets/images/banner-images/bg4.webp";
-import BG5 from "@/assets/images/banner-images/bg5.webp";
-import BG6 from "@/assets/images/banner-images/bg6.webp";
+import BG1 from "@/assets/banner-images/bg1.webp";
+import BG2 from "@/assets/banner-images/bg2.webp";
+import BG3 from "@/assets/banner-images/bg3.webp";
+import BG4 from "@/assets/banner-images/bg4.webp";
+import BG5 from "@/assets/banner-images/bg5.webp";
+import BG6 from "@/assets/banner-images/bg6.webp";
 
-import sideIcon from "@/assets/images/banner-images/sideIcon.svg";
-import Icon1 from "@/assets/images/banner-images/icon1.webp";
-import Icon2 from "@/assets/images/banner-images/icon2.webp";
-import Icon3 from "@/assets/images/banner-images/icon3.webp";
-import Icon4 from "@/assets/images/banner-images/icon4.webp";
+import sideIcon from "@/assets/banner-images/sideIcon.svg";
+import Icon1 from "@/assets/banner-images/icon1.webp";
+import Icon2 from "@/assets/banner-images/icon2.webp";
+import Icon3 from "@/assets/banner-images/icon3.webp";
+import Icon4 from "@/assets/banner-images/icon4.webp";
 
-import Brand1 from "@/assets/images/brands/google.webp";
-import Brand2 from "@/assets/images/brands/chat-gpt.webp";
-import Brand3 from "@/assets/images/brands/gemini.webp";
-import Brand4 from "@/assets/images/brands/tiktok.webp";
-import Brand5 from "@/assets/images/brands/youtube.webp";
-import Brand6 from "@/assets/images/brands/pinterest.webp";
-import Brand7 from "@/assets/images/brands/giphy.webp";
-import Brand8 from "@/assets/images/brands/reddit.webp";
-import Brand9 from "@/assets/images/brands/amazon.webp";
+import Brand1 from "@/assets/brands/google.webp";
+import Brand2 from "@/assets/brands/chat-gpt.webp";
+import Brand3 from "@/assets/brands/gemini.webp";
+import Brand4 from "@/assets/brands/tiktok.webp";
+import Brand5 from "@/assets/brands/youtube.webp";
+import Brand6 from "@/assets/brands/pinterest.webp";
+import Brand7 from "@/assets/brands/giphy.webp";
+import Brand8 from "@/assets/brands/reddit.webp";
+import Brand9 from "@/assets/brands/amazon.webp";
 
 const backgrounds = [BG1, BG2, BG3, BG4, BG5, BG6];
 const Brands = [Brand1, Brand2, Brand3, Brand4, Brand5, Brand6, Brand7, Brand8, Brand9];
