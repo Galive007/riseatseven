@@ -13,20 +13,20 @@ import { HiOutlineArrowUpRight } from "react-icons/hi2";
  */
 const DrivingDemand = () => {
   return (
-    <section className="w-full bg-[#f5f5f5] py-12 xl:py-24 font-sans selection:bg-black selection:text-white">
-      <div className="w-full px-4 md:px-7">
+    <section className="w-full bg-transparent py-12 xl:py-24 font-sans selection:bg-black selection:text-white">
+      <div className="w-full px-2 md:px-5">
         
         {/* Main Wrapper: flex-col-reverse for mobile stacking order */}
         <div className="w-full flex justify-between items-start flex-col-reverse md:flex-row gap-x-5 gap-y-8 md:gap-y-5">
           
           {/* --- LEFT COLUMN (Desktop) / BOTTOM AREA (Mobile) --- */}
-          <div className="w-full mb-1 md:mt-2 md:mb-0 max-w-sm xl:max-w-xl 3xl:max-w-2xl 4xl:max-w-3xl">
+          <div className="w-full mb-1 md:mt-2 md:mb-0  xl:max-w-xl 3xl:max-w-2xl 4xl:max-w-3xl">
             <div className="text-balance text-left text-gray-900 text-lg/tight lg:text-lg/tight xl:text-2xl/none 4xl:text-3xl/none font-medium tracking-tight">
               A global team of search-first content marketers engineering semantic relevancy & category signals for both the internet and people
             </div>
             
             {/* Mobile/Medium-Only Buttons (Positioned under description on mobile) */}
-            <div className="flex flex-wrap gap-4 w-full mt-8 lg:hidden">
+            <div className="flex flex-wrap gap-4 w-full text-center mt-8 lg:hidden">
               <ActionButton text="Our Story" primary />
               <ActionButton text="Our Services" />
             </div>

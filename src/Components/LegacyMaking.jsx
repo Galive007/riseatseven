@@ -87,7 +87,7 @@ export default function LegacyMaking() {
     <section ref={containerRef} className="w-full py-0">
       
       {/* ── MOBILE SECTION (Swiper + Red Mark Pagination) ── */}
-      <div className="w-full py-10 px-4 md:px-7 lg:hidden">
+      <div className="w-full py-10 px-2 md:px-7 lg:hidden">
         <div className="flex justify-center mb-6">
           <h2 className="text-gray-900 text-sm font-medium uppercase tracking-widest">
             Legacy In The Making

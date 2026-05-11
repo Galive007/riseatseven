@@ -34,7 +34,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="w-full p-4 bg-transparent font-sans">
+    <footer className="w-full p-2 bg-transparent font-sans">
       {/* Main Container */}
       <div className="bg-[#0B0B0B] rounded-[2.5rem] md:rounded-[2rem] p-6 md:p-7 flex flex-col overflow-hidden">
         
