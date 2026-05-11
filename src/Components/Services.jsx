@@ -25,7 +25,7 @@ const Services = () => {
   const rightServices = services.slice(3);
 
   return (
-    <section className="w-full bg-transparent selection:bg-black selection:text-white">
+    <section className="w-full bg-transparent pt-7 md:pt-0 selection:bg-black selection:text-white">
       <div className="px-4 md:px-5">
         
         {/* HEADER */}

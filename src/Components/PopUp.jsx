@@ -10,7 +10,7 @@ export default function PopUp() {
   useGSAP(() => {
     gsap.to(loaderRef.current, {
       y: "-140vh",
-      duration: 1,
+      duration: 2,
       ease: "expo.inOut",
       onComplete: () => {
         loaderRef.current?.remove();
