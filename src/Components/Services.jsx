@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { ArrowUpRight } from "lucide-react";
 
 // Images
-import ourServicesImg from '@/assets/services/ourservices.webp'; 
+import ourServicesImg from '@/assets/services/ourservices.webp';
 import serviceImg1 from '@/assets/services/ourservices1.webp';
 import serviceImg2 from '@/assets/services/ourservices2.webp';
 import serviceImg3 from '@/assets/services/ourservices3.webp';
@@ -15,9 +15,9 @@ const Services = () => {
   const services = [
     { title: "Digital PR", img: serviceImg1 },
     { title: "Organic Social & Content", img: serviceImg4 },
+    { title: "Data & Insights", img: serviceImg3 },
     { title: "Search & Growth Strategy", img: serviceImg2 },
     { title: "Content Experience", img: serviceImg5 },
-    { title: "Data & Insights", img: serviceImg3 },
     { title: "Onsite SEO", img: serviceImg6 },
   ];
 
@@ -27,7 +27,7 @@ const Services = () => {
   return (
     <section className="w-full bg-transparent pt-7 md:pt-0 selection:bg-black selection:text-white">
       <div className="px-4 md:px-5">
-        
+
         {/* HEADER */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
           <h2 className="flex items-center flex-wrap text-[4rem] md:text-7xl lg:text-8xl font-semibold tracking-tighter text-gray-900 leading-none">
@@ -51,28 +51,28 @@ const Services = () => {
         <div className="lg:hidden flex flex-col">
           {services.map((service, i) => (
             <div key={i} className="flex items-center gap-4 py-2 border-b border-gray-300">
-              
+
               {/* LEFT IMAGE */}
               <div className="relative w-12 h-12 rounded-lg overflow-hidden flex-shrink-0">
                 <Image src={service.img} alt={service.title} fill className="object-cover" />
               </div>
 
-              {/* TEXT (ALWAYS BLACK) */}
+              {/* TEXT */}
               <h3 className="text-xl sm:text-2xl font-medium text-black tracking-tight">
                 {service.title}
               </h3>
             </div>
           ))}
 
-          {/* MOBILE BUTTON (BOTTOM) */}
+          {/* MOBILE BUTTON */}
           <div className="mt-6">
             <ActionButton text="View All Services" full />
           </div>
         </div>
 
-        {/* ================= DESKTOP (UNCHANGED) ================= */}
+        {/* ================= DESKTOP ================= */}
         <div className="hidden lg:grid grid-cols-2 gap-x-24 xl:gap-x-32">
-          
+
           <div className="flex flex-col">
             {leftServices.map((service, index) => (
               <ServiceItem key={index} title={service.title} bgImg={service.img} />
@@ -93,30 +93,32 @@ const Services = () => {
 
 const ServiceItem = ({ title, bgImg }) => {
   return (
-    <div className="group relative w-full border-b border-gray-300 mb-8 pb-6 cursor-pointer overflow-hidden transition-all duration-500">
-      
-      {/* DESKTOP HOVER ONLY */}
+    <div className="group relative w-full border-b border-gray-30 pb-6 cursor-pointer overflow-hidden transition-all duration-500">
+
+      {/* HOVER BG */}
       <div className="absolute inset-0 z-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-full overflow-hidden scale-95 group-hover:scale-100">
         <Image src={bgImg} alt={title} fill className="object-cover brightness-[0.6]" />
       </div>
 
+      {/* CONTENT */}
       <div className="relative z-10 flex items-center top-3 justify-between transition-all duration-500 group-hover:px-8 text-black group-hover:text-white">
-        
+
         <div className="opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0 order-first">
           <ArrowUpRight className="w-8 h-8 md:w-16 md:h-16" />
         </div>
 
-        <h3 className="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight leading-tight flex-grow m-5 group-hover:pl-4 transition-all duration-500">
+        {/* ✅ FIXED HERE ONLY */}
+        <h3 className="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight leading-tight flex-grow my-5 group-hover:pl-4 transition-all duration-500 whitespace-nowrap">
           {title}
         </h3>
-        
+
         <div className="w-10 group-hover:hidden md:block hidden"></div>
       </div>
     </div>
   );
 };
 
-/* BUTTON (REUSABLE COMPONENT) */
+/* BUTTON */
 const ActionButton = ({ text, full = false }) => {
   return (
     <a
