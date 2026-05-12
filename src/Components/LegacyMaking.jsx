@@ -56,7 +56,7 @@ export default function LegacyMaking() {
     // Desktop: Smooth Staggered Exit while pinned
     mm.add("(min-width: 1024px)", () => {
       const cardsEl = gsap.utils.toArray(".stack-card");
-      
+
       gsap.set(cardsEl, { transformOrigin: "center center" });
 
       const tl = gsap.timeline({
@@ -75,7 +75,7 @@ export default function LegacyMaking() {
       tl.to(cardsEl, {
         yPercent: -150,
         rotate: -50,
-        stagger: 1, 
+        stagger: 1,
         ease: "power2.inOut",
       });
     });
@@ -85,7 +85,7 @@ export default function LegacyMaking() {
 
   return (
     <section ref={containerRef} className="w-full py-0">
-      
+
       {/* ── MOBILE SECTION (Swiper + Red Mark Pagination) ── */}
       <div className="w-full py-10 px-2 md:px-7 lg:hidden">
         <div className="flex justify-center mb-6">
@@ -116,7 +116,7 @@ export default function LegacyMaking() {
                   <Image src={card.image} alt={card.title} fill className="object-cover" />
                 </div>
                 <h3 className="text-3xl font-medium mb-4">{card.title}</h3>
-                <div 
+                <div
                   className="text-sm leading-normal opacity-90"
                   dangerouslySetInnerHTML={{ __html: card.description }}
                 />
@@ -127,7 +127,7 @@ export default function LegacyMaking() {
 
         {/* This container holds the progress bar */}
         <div className="w-full mt-10 px-2">
-           <div className="js-pagination-bullet !relative !h-[2px] !w-full !bg-black/10 rounded-full overflow-hidden"></div>
+          <div className="js-pagination-bullet !relative !h-[2px] !w-full !bg-black/10 rounded-full overflow-hidden"></div>
         </div>
       </div>
 
@@ -138,8 +138,8 @@ export default function LegacyMaking() {
         style={{ height: "300vh" }} // Provides the scroll "track" for the sticky effect
       >
         <div className="sticky top-0 w-full h-screen overflow-hidden flex items-center justify-center">
-          
-          <div className="absolute top-12 w-full flex justify-center">
+
+          <div className="absolute top-7 w-full flex justify-center">
             <h2 className="text-gray-900 text-lg font-medium tracking-tight">
               Legacy In The Making
             </h2>
@@ -150,7 +150,7 @@ export default function LegacyMaking() {
               <div
                 key={index}
                 className={`stack-card absolute inset-0 ${card.bg} ${card.text} rounded-[40px] p-14 flex flex-col items-center justify-center text-center shadow-2xl`}
-                style={{ 
+                style={{
                   zIndex: cards.length - index,
                   transform: `rotate(${card.initialRotate}deg)`,
                   willChange: 'transform'
@@ -162,7 +162,7 @@ export default function LegacyMaking() {
                 <h2 className="text-6xl font-medium tracking-tighter mb-6">
                   {card.title}
                 </h2>
-                <div 
+                <div
                   className="max-w-md text-base leading-relaxed opacity-90"
                   dangerouslySetInnerHTML={{ __html: card.description }}
                 />
