@@ -36,21 +36,21 @@ const Footer = () => {
   return (
     <footer className="w-full p-2 bg-transparent font-sans">
       {/* Main Container */}
-      <div className="bg-[#0B0B0B] rounded-[2.5rem] md:rounded-[2rem] p-6 md:p-7 flex flex-col overflow-hidden">
-        
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-20">
+      <div className="bg-[#0B0B0B] rounded-[1.5rem] md:rounded-[1.5rem] p-4 md:p-7 flex flex-col overflow-hidden">
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-12 mb-10 md:mb-20">
           {/* Left: Newsletter & Socials */}
-          <div className="lg:col-span-5 flex flex-col gap-8">
-            <h2 className="text-2xl md:text-4xl font-medium text-white tracking-tight leading-tight">
+          <div className="lg:col-span-5 flex flex-col gap-4 md:gap-8">
+            <h2 className="text-2xl md:text-4xl mt-5 mb-2 font-medium text-white tracking-tight leading-tight">
               Stay updated with Rise news
             </h2>
-            
+
             {/* Email Input */}
             <div className="relative w-full max-w-md group">
               <input
                 type="email"
                 placeholder="Your Email Address"
-                className="w-full bg-[#1A1A1A] text-white rounded-full py-4 px-6 outline-none border border-transparent focus:border-gray-700 transition-all placeholder:text-gray-500"
+                className="w-full bg-[#1A1A1A] text-white rounded-full py-3 md:py-4 px-3 md:px-6 outline-none border border-transparent focus:border-gray-700 transition-all placeholder:text-gray-500"
               />
               <button className="absolute right-2 top-1/2 -translate-y-1/2 bg-[#A7F3D0] p-2.5 rounded-full hover:scale-105 transition-transform duration-200">
                 <DiagonalArrow className="w-5 h-5 text-black" />
@@ -63,7 +63,7 @@ const Footer = () => {
                 <Link
                   key={social.name}
                   href="#"
-                  className="bg-white hover:bg-[#A7F3D0] h-8 px-3 rounded-full hover:rounded-lg transition-all duration-300 flex items-center gap-3 group shrink-0"
+                  className="bg-white hover:bg-[#A7F3D0] h-auto md:h-8 px-1 md:px-3 rounded-full hover:rounded-lg transition-all duration-300 flex items-center gap-1 md:gap-3 group shrink-0"
                 >
                   <div className="text-black w-[15px] h-[15px] flex justify-center items-center">
                     {social.icon}
@@ -75,16 +75,16 @@ const Footer = () => {
           </div>
 
           {/* Right: Navigation Links */}
-          <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             <div className="grid grid-cols-2 md:grid-cols-2 col-span-1 md:col-span-2 gap-4">
-              <div className="border-l border-gray-800/60 pl-6 flex flex-col gap-2">
+              <div className="border-l border-gray-800/60 pl-2 md:pl-6 flex flex-col gap-0 md:gap-2">
                 {["Services", "Work", "About", "Culture", "Meet The Risers"].map((link) => (
                   <TransitionLink key={link} href="#" className="text-white text-lg font-medium hover:text-[#A7F3D0] transition-colors">
                     {link}
                   </TransitionLink>
                 ))}
               </div>
-              <div className="border-l border-gray-800/60 pl-6 flex flex-col gap-2">
+              <div className="border-l border-gray-800/60 pl-2 md:pl-6 flex flex-col gap-0 md:gap-2">
                 {["Testimonials", "Blog", "Webinars", "Careers"].map((link) => (
                   <TransitionLink key={link} href="#" className="text-white text-lg font-medium hover:text-[#A7F3D0] transition-colors">
                     {link}
@@ -92,7 +92,7 @@ const Footer = () => {
                 ))}
               </div>
             </div>
-            <div className="border-l border-gray-800/60 pl-6 flex flex-col gap-2">
+            <div className="border-l border-gray-800/60 pl-2 md:pl-6 flex flex-col gap-0 md:gap-2">
               {["Sheffield", "Manchester", "London", "New York", "Contact"].map((link) => (
                 <TransitionLink key={link} href="#" className="text-white text-lg font-medium hover:text-[#A7F3D0] transition-colors">
                   {link}
@@ -103,18 +103,52 @@ const Footer = () => {
         </div>
 
         {/* Brand Typography */}
-        <div className="w-full mt-auto pt-10 border-t border-gray-800/20">
+        <div className="w-full mt-auto pt-0 md:pt-10 border-t border-gray-800/20">
           <Logo className="text-white w-full h-auto" />
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-8 pt-8 border-t border-gray-800/40 flex flex-col lg:flex-row justify-between items-start lg:items-end gap-6 text-[10px] text-gray-500 uppercase tracking-widest font-bold">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <span>© 2026 Rise at Seven Ltd.</span>
-            <TransitionLink href="#" className="hover:text-white transition-colors">Privacy Policy</TransitionLink>
-            <TransitionLink href="#" className="hover:text-white transition-colors">Terms & conditions</TransitionLink>
+        {/* Bottom Bar */}
+        <div className="mt-5 md:mt-8 pt-5 md:pt-8 border-t border-gray-800/40 flex flex-col lg:flex-row justify-between items-start lg:items-end gap-6 text-[10px] text-gray-500 tracking-widest font-bold">
+
+          {/* LEFT SIDE */}
+          <div className="flex flex-wrap items-center gap-y-2 text-white">
+
+            <span className="after:content-['•'] after:mx-2 after:text-white">© 2025 Rise at Seven Ltd. All rights reserved</span>
+
+            {/* RED MARK 1 */}
+            <Link
+              href="#"
+              className="text-white transition-colors after:content-['•'] after:mx-2 after:text-white"
+            >
+              Company Number 11955187
+            </Link>
+
+            {/* RED MARK 2 */}
+            <Link
+              href="#"
+              className="text-white transition-colors after:content-['•'] after:mx-2 after:text-white"
+            >
+              VAT Registered GB 322402945
+            </Link>
+
+            {/* RED MARK 3 */}
+            <Link
+              href="#"
+              className="text-white transition-colors after:content-['•'] after:mx-2 after:text-white"
+            >
+              Privacy Policy
+            </Link>
+
+            <Link href="#" className="text-white transition-colors after:content-['•'] after:mx-2 after:text-white">
+              Terms & conditions
+            </Link>
           </div>
-          <div>Website MadeByShape</div>
+
+          {/* RIGHT SIDE */}
+          <div className="text-white">
+            Website MadeByShape
+          </div>
         </div>
       </div>
     </footer>
@@ -125,7 +159,7 @@ const Footer = () => {
 
 const DiagonalArrow = ({ className }) => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" className={className} xmlns="http://www.w3.org/2000/svg">
-    <path d="M7 17L17 7M17 7H7M17 7V17" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M7 17L17 7M17 7H7M17 7V17" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 

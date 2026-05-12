@@ -58,7 +58,7 @@ const Services = () => {
               </div>
 
               {/* TEXT */}
-              <h3 className="text-xl sm:text-2xl font-medium text-black tracking-tight">
+              <h3 className="text-[30px] font-medium text-black tracking-tight">
                 {service.title}
               </h3>
             </div>

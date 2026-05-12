@@ -111,7 +111,7 @@ export default function LegacyMaking() {
         >
           {cards.map((card, idx) => (
             <SwiperSlide key={idx} className="!h-auto">
-              <div className={`${card.bg} ${card.text} rounded-3xl p-8 flex flex-col items-center text-center aspect-square justify-center`}>
+              <div className={`${card.bg} ${card.text} rounded-3xl p-8 w-[360px] md:w-auto h-[560px] md:h-auto mx-auto flex flex-col items-center text-center aspect-square justify-center`}>
                 <div className="rounded-2xl overflow-hidden w-full aspect-4/3 mb-6 relative">
                   <Image src={card.image} alt={card.title} fill className="object-cover" />
                 </div>
